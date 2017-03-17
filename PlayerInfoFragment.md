@@ -4,7 +4,7 @@
 
 ## Expandable List:
  ### Data format that it expects?
-     It expects a Pair<List<String>, List<ScoreBoard>>. The List<String> is just a list of Players' names and the List<ScoreBoard> is a list of each Player's score board. 
+   It expects a Pair<List<String>, List<ScoreBoard>>. The List<String> is just a list of Players' names and the List<ScoreBoard> is a list of each Player's score board. 
 
 ### Where is the data coming from?
-     From the PlayersInfoPresenter class specifically from the function getListInfo()
+   From the PlayersInfoPresenter class specifically from the function getListInfo()
